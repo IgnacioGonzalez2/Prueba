@@ -11,3 +11,17 @@
 03/02/2026  16:55               466 traza.log
                5 archivos          1.547 bytes
                1 dirs  417.833.611.264 bytes libres
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 62A2-0FDE
+
+ Directorio de C:\proyecto
+
+03/02/2026  18:20    <DIR>          .
+03/02/2026  16:55                24 .gitignore
+03/02/2026  16:49               742 fichero3.txt
+03/02/2026  17:10               516 fichero4.txt
+03/02/2026  18:20               328 fichero_nuevo.txt
+03/02/2026  18:04    <DIR>          subcarpeta
+03/02/2026  16:55               466 traza.log
+               5 archivos          2.076 bytes
+               2 dirs  418.315.124.736 bytes libres
