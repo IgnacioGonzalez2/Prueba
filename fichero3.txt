@@ -8,3 +8,13 @@
 03/02/2026  16:35               315 fichero_nuevo.txt
                2 archivos            315 bytes
                1 dirs  417.834.352.640 bytes libres
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 62A2-0FDE
+
+ Directorio de C:\proyecto
+
+03/02/2026  16:46    <DIR>          .
+03/02/2026  16:46               371 fichero3.txt
+03/02/2026  16:35               315 fichero_nuevo.txt
+               2 archivos            686 bytes
+               1 dirs  417.834.123.264 bytes libres
