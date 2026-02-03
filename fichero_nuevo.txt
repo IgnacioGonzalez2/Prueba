@@ -1,4 +1,4 @@
- El volumen de la unidad C no tiene etiqueta.
+ v3 El volumen de la unidad C no tiene etiqueta.
  El n£mero de serie del volumen es: 62A2-0FDE
 
  Directorio de C:\proyecto
